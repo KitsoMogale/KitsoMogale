@@ -11,9 +11,3 @@
 
 Communications: 
 kitsomogale19@gmail.com
-
-Jesus is King and my Saviour. He can save you too. Infact, He already saved you, you just have to receive it in faith.
-
-https://findingpurpose.netlify.app/
-
-
